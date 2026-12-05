@@ -54,3 +54,13 @@ filegroup {
         "tests/src/com/android/inputmethod/latin/makedict/**/*.java",
     ],
 }
+
+filegroup {
+    name: "latinime_keyboard_layout_res",
+    srcs: [
+        "java/res/values/*.xml",
+        "java/res/xml/*.xml",
+        "tools/make-keyboard-text/res/**/*.xml",
+    ],
+    visibility: ["//visibility:public"],
+}
